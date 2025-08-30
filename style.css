@@ -1,0 +1,207 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+html, body {
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    overflow-x: hidden;
+    display: grid;
+}
+.main-container {
+    width: 100vw;
+    height: 100vh;
+    position: absolute;
+    display: grid;
+}
+/* main css components */
+.top {
+    width: 100vw;
+    height: 20vh;
+    display: flex;
+    justify-content: space-between;
+    /*padding-bottom: 40px; */
+    position: relative;
+    border: outset 3px #683f17;
+}
+.mid {
+    width: 100vw;
+    height: auto;
+    position: relative;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+}
+.btm {
+    width: 100vw;
+    height: auto;
+    position: relative;
+}
+/* End of css main css components */
+.center-piece {
+    width: 50vw;
+    height: 25vh;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    /*position: fixed*/
+    top: 29%;
+    left: 25%;
+    /*border: outset 3px gray;*/
+    border: groove;
+    /*border: solid 10px, 10px, 10px transparent;
+    border-image: url(images/mahogany.jpg) 30 stretch;
+    border-image-repeat: none;
+    border-image-width: 10px;*/
+    background-color: yellow;
+    overflow: hidden;
+    margin: 0;
+}
+.logobx {
+    width: 22vw;
+    height: 27vh;
+    position: relative;
+}
+.brand-name {
+    letter-spacing: 10px;
+    font-family: "Fascinate Inline", system-ui, sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    position: relative;
+    top: 70%;
+}
+span {
+    position: relative; 
+    left: 2%;
+    font-family: "limelight", "sans-serif";
+    font-weight: 200;
+    font-style: normal;
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+    color: red;
+    border: 2px solid red;
+    border-radius: 10px;
+    height: 6vh;
+    width: 20vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+.top_left, .top_right {
+    /*border: 2px solid black; */
+    width: 45vw;
+    height: auto;
+    position: relative;
+    top: 10px;
+    display: flex;
+   /* justify-content: space-between; */
+}
+.top_left {
+  
+}
+.top_right {
+    
+}
+.adsrbx{
+    display: flex;
+    letter-spacing: 5px;
+    position: relative;
+    top: 95%;
+    width: 10vw;
+    height: auto;
+    /*border: 1px solid black;
+    /*align-items: center;
+    justify-content: center;
+    position: relative;
+    left: 45%;*/
+
+}
+.abox {
+    width: 2vw;
+    height: 10vh;
+}
+.a , .d , .s , .r {
+   /* position: relative;
+    top: 25px;
+    letter-spacing: 2px;
+  */  
+}
+.drumpadbox {
+    width: 20vw;
+    height: 25vh;
+    border: 3px double #402510;
+    position: relative;
+    border-style: groove;
+    border-radius: 5px;
+    display: inline-block;
+    align-content: center;
+}
+.drumpadbox2 {
+    width: 20vw;
+    height: 25vh;
+    border: 3px double #402510;
+    border-radius: 5px;
+    position: relative;
+    border-style: groove;
+    position: relative;
+    align-content: center;
+}
+.topbx, .btmbx {
+    display: flex;
+    justify-content: space-around;
+    position: relative;
+}
+.topbx {
+    bottom: 20px;
+}
+.btmbx {
+    top: 20px;
+}
+.drumpad {
+    width: 6vw;
+    height: 7vh;
+    border: 3.5px double black;
+    border-style: groove;
+    border-radius: 15px;
+    /*background-color: red;*/
+    background-image: linear-gradient(to right, rgba(255, 134, 102), rgba(255,0,0,1));
+}
+.gorilla {
+    position: relative;
+    width: 17vw;
+    height: 17vh;
+}
+.btm {
+    width: 100vw;
+    height: auto;
+    position: relative;
+}
+.key-container {
+    width: 51vw;
+    height: 12vh;
+    border-top: 10px transparent;
+    border-style: groove;
+    border-color: darkgreen;
+    background-color: white;
+    display: flex;
+    position: relative;
+    left: 25%;
+}
+.wcell {
+    width: 5.2vw;
+    height: auto;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+.bcell {
+    width: 1.3vw;
+    height: 6.5vh;
+    background-color: black;
+    position: fixed;
+    position: relative;
+}
