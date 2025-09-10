@@ -13,64 +13,29 @@ html, body {
 .main-container {
     width: 100vw;
     height: 100vh;
-    position: absolute;
+    position: relative;
     display: grid;
+    justify-content: space-around;
+    border: 8px groove green;
 }
 /* main css components */
 .top {
-    width: 100vw;
-    height: 20vh;
+    width: 97.8vw;
+    height: auto;
     display: flex;
     justify-content: space-between;
     /*padding-bottom: 40px; */
     position: relative;
-    border: outset 3px #683f17;
+    border-top: 3px ridge brown;
+    border-left: 3px ridge brown;
+    border-bottom:3px ridge brown;
 }
-.mid {
-    width: 100vw;
+.top_left, .top_right {
+    width: 45vw;
     height: auto;
     position: relative;
+    top: 10px;
     display: flex;
-    justify-content: space-around;
-    padding: 10px;
-}
-.btm {
-    width: 100vw;
-    height: auto;
-    position: relative;
-}
-/* End of css main css components */
-.center-piece {
-    width: 50vw;
-    height: 25vh;
-    display: flex;
-    justify-content: center;
-    text-align: center;
-    /*position: fixed*/
-    top: 29%;
-    left: 25%;
-    /*border: outset 3px gray;*/
-    border: groove;
-    /*border: solid 10px, 10px, 10px transparent;
-    border-image: url(images/mahogany.jpg) 30 stretch;
-    border-image-repeat: none;
-    border-image-width: 10px;*/
-    background-color: yellow;
-    overflow: hidden;
-    margin: 0;
-}
-.logobx {
-    width: 22vw;
-    height: 27vh;
-    position: relative;
-}
-.brand-name {
-    letter-spacing: 10px;
-    font-family: "Fascinate Inline", system-ui, sans-serif;
-    font-weight: 400;
-    font-style: normal;
-    position: relative;
-    top: 70%;
 }
 span {
     position: relative; 
@@ -81,29 +46,13 @@ span {
     font-size: 1.5rem;
     letter-spacing: 2px;
     color: red;
-    border: 2px solid red;
+    border: 3px solid red;
     border-radius: 10px;
     height: 6vh;
     width: 20vh;
     display: flex;
     justify-content: space-evenly;
-    align-items: center;
-    
-}
-.top_left, .top_right {
-    /*border: 2px solid black; */
-    width: 45vw;
-    height: auto;
-    position: relative;
-    top: 10px;
-    display: flex;
-   /* justify-content: space-between; */
-}
-.top_left {
-  
-}
-.top_right {
-    
+    align-items: center; 
 }
 .adsrbx{
     display: flex;
@@ -112,42 +61,23 @@ span {
     top: 95%;
     width: 10vw;
     height: auto;
-    /*border: 1px solid black;
-    /*align-items: center;
-    justify-content: center;
-    position: relative;
-    left: 45%;*/
-
 }
 .abox {
     width: 2vw;
     height: 10vh;
 }
-.a , .d , .s , .r {
-   /* position: relative;
-    top: 25px;
-    letter-spacing: 2px;
-  */  
-}
-.drumpadbox {
-    width: 20vw;
-    height: 25vh;
-    border: 3px double #402510;
+.mid {
+    width: 97.8vw;
+    height: auto;
     position: relative;
-    border-style: groove;
-    border-radius: 5px;
-    display: inline-block;
-    align-content: center;
-}
-.drumpadbox2 {
-    width: 20vw;
-    height: 25vh;
-    border: 3px double #402510;
-    border-radius: 5px;
-    position: relative;
-    border-style: groove;
-    position: relative;
-    align-content: center;
+    display: flex;
+    align-items: center;
+    /*top: 2%;*/
+    justify-content: space-around;
+    /*padding: 10px;*/
+    border-top: 3px ridge brown;
+    border-left: 3px ridge brown;
+    border-bottom:3px ridge brown;
 }
 .topbx, .btmbx {
     display: flex;
@@ -160,24 +90,63 @@ span {
 .btmbx {
     top: 20px;
 }
+.drumpadbox {
+    width: 22vw;
+    height: 25vh;
+    border: 3px solid #402510;
+    position: relative;
+    right: .5%;
+    border-style: groove;
+    border-radius: 5px;
+    align-content: center;
+}
+.drumpadbox2 {
+    width: 22vw;
+    height: 25vh;
+    border: 3px solid #402510;
+    border-style: groove;
+    border-radius: 5px;
+    position: relative;
+    align-content: center;
+}
 .drumpad {
-    width: 6vw;
+    width: 8vw;
     height: 7vh;
     border: 3.5px double black;
     border-style: groove;
     border-radius: 15px;
-    /*background-color: red;*/
     background-image: linear-gradient(to right, rgba(255, 134, 102), rgba(255,0,0,1));
 }
+.center-piece {
+    width: 50vw;
+    height: 25vh;
+    left: 25%;
+    display: flex;
+    justify-content: center;
+    border: groove;
+    background-color: yellow;
+    overflow: hidden;
+    margin: 0;
+}
 .gorilla {
-    position: relative;
-    width: 17vw;
+    width: auto;
     height: 17vh;
+    position: fixed;
+}
+.brand-name {
+    letter-spacing: 10px;
+    font-family: "Fascinate Inline", system-ui, sans-serif;
+    font-style: normal;
+    position: relative;
+    top: 75%;
 }
 .btm {
-    width: 100vw;
+    width: 97.8vw;
     height: auto;
     position: relative;
+    border-top: 3px ridge brown;
+    border-left: 3px ridge brown;
+    border-bottom:3px ridge brown;
 }
 .key-container {
     width: 51vw;
@@ -189,6 +158,7 @@ span {
     display: flex;
     position: relative;
     left: 25%;
+    top: 45%;
 }
 .wcell {
     width: 5.2vw;
@@ -205,3 +175,9 @@ span {
     position: fixed;
     position: relative;
 }
+/* End */
+
+
+
+
+
