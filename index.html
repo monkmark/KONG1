@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
+        <!-- Essential Tags -->
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>KONG1 | Stonely </title>
         <link rel="stylesheet" type="text/css" href="/style.css">
         <!-- Windows 98 CSS -->
-        <link rel="stylesheet" href="https://unpkg.com/98.css"
->
+        <link rel="stylesheet" href="https://unpkg.com/98.css">
         <!-- GOOGLE FONTS -->
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,40 +19,48 @@
     </head>
     <body>
         <div class="main-container">
-            <div class="top">
-                <div class="top_left">
+            <section class="top">
+                <section class="topleft">
                     <span>KONG1</span>
-                </div>
-                <div class="adsrbx">
-                    <div class="abox">
-                        <input type="range" orient="vertical" />
-                        <p class="a">A</p>
+                </section>
+                <section class="topmiddle">
+                    <div class="adsrbx">
+                            <div class="slider_box">
+                                 <input type="range" min="0" max="10" value="5"  class="vertical-slider"/>
+                                <p class="a">A</p>
+                            </div>
+                            <div class="slider_box">
+                                 <input type="range" min="0" max="10" value="5" class="vertical-slider" />
+                                <p class="d">D</p>
+                            </div>
+                            <div class="slider_box">
+                                 <input type="range"  min="0" max="10" value="5" class="vertical-slider" />
+                                <p class="s">S</p>
+                            </div>
+                           <div class="slider_box">
+                                <input type="range"  min="0" max="10" value="5" class="vertical-slider"/>
+                                <p class="r">R</p>
+                           </div>
                     </div>
-                    <div class="dbox">
-                         <input type="range" orient="vertical" />
-                         <p class="d">D</p>
-                    </div>
-                    <div class="sbox">
-                        <input type="range" orient="vertical" />
-                        <p class="s">S</p>
-                    </div>
-                    <div class="rbox">
-                        <input type="range" orient="vertical" />
-                        <p class="r">R</p>
-                    </div>
-                </div>
-                <div class="top_right">
-                </div>
-            </div>
-            <div class="mid">
+                </section>
+                <section class="topright">
+                    <section class="vertbox">
+                        <p>Hi</p>
+                    </section>
+                    <section class="vertbox2">
+                        <p>Hi</p>
+                    </section>
+                </section>
+            </section>
+            <section class="mid">
                 <div class="drumpadbox">
                     <div class="topbx">
-                        <div class="drumpad"></div>
-                        <div class="drumpad"></div>
+                        <div class="leftdrumpad"></div>
+                        <div class="rightdrumpad"></div>
                     </div>
                     <div class="btmbx">
-                        <div class="drumpad"></div>
-                        <div class="drumpad"></div>
+                        <div class="btmleftdrumpad"></div>
+                        <div class="btmrightdrumpad"></div>
                         
                     </div>
                 </div>
@@ -62,20 +70,16 @@
                 </div>
                 <div class="drumpadbox2">
                    <div class="topbx">
-                        <div class="drumpad"></div>
-                        <div class="drumpad"></div>
+                        <div class="leftdrumpad"></div>
+                        <div class="rightdrumpad"></div>
                     </div>
                     <div class="btmbx">
-                        <div class="drumpad"></div>
-                        <div class="drumpad"></div>
-                         
+                        <div class="btmleftdrumpad"></div>
+                        <div class="btmrightrumpad"></div>
                     </div>
                 </div>
-            </div>
-            <div class="btm">
-                <div>
-                   
-                </div>
+            </section>
+            <section class="btm">
                 <div class="key-container">
             <!--First Scale 7 Notes-->
                     <div class="wcell">
@@ -98,7 +102,7 @@
                     </div>
                     <div class="wcell">
                         <div class="bcell"></div>
-                </div> 
+                    </div> 
             <!--End Of First Scale-->
                     <div class="wcell">
                         <div class="bcell"></div>
@@ -122,7 +126,7 @@
                         <div class="bcell"></div>
                     </div>
                 </div>
-            </div>
+            </section>
         </div>
     </body>
     <script src="script.js"></script>
