@@ -142,38 +142,10 @@ span {
     display: flex;
     justify-content: space-evenly;
 }
-.leftdrumpad {
+.leftdrumpad, .rightdrumpad, .btmleftdrumpad, .btmrightdrumpad {
     width: 8vw;
     height: 8.5vh;
     position: relative;
-    border: 3.5px double black;
-    border-style: groove;
-    border-radius: 15px;
-    background-image: linear-gradient(to right, rgba(255, 134, 102), rgba(255,0,0,1));
-}
-.rightdrumpad {
-    width: 8vw;
-    height: 8.5vh;
-    position: relative; 
-    /*bottom: 5px;*/
-    border: 3.5px double black;
-    border-style: groove;
-    border-radius: 15px;
-    background-image: linear-gradient(to right, rgba(255, 134, 102), rgba(255,0,0,1));
-}
-.btmleftdrumpad {
-    width: 8vw;
-    height: 8.5vh;
-    position: relative; 
-    border: 3.5px double black;
-    border-style: groove;
-    border-radius: 15px;
-    background-image: linear-gradient(to right, rgba(255, 134, 102), rgba(255,0,0,1));
-}
-.btmrightdrumpad {
-    width: 8vw;
-    height: 8.5vh;
-    position: relative; 
     border: 3.5px double black;
     border-style: groove;
     border-radius: 15px;
@@ -203,7 +175,7 @@ span {
     position: relative;
     top: 75%;
 }
-/* End of Middle Section Componengts */
+/* End of Middle Section ComponenSts */
 /* Bottom section components */
 .key-container {
     width: 51vw;
