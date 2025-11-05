@@ -115,7 +115,6 @@ span {
     border-style: groove;
     border-radius: 5px;
     /* align-content: center;*/
-
     display: grid;
     justify-content: center;
     position: relative;
@@ -129,7 +128,6 @@ span {
     position: relative;
     right: 1.5%;
     /*align-content: center;*/
-
     display: grid;
     justify-content: center;
     position: relative;
@@ -175,7 +173,7 @@ span {
     position: relative;
     top: 75%;
 }
-/* End of Middle Section ComponenSts */
+/* End of Middle Section Components */
 /* Bottom section components */
 .key-container {
     width: 51vw;

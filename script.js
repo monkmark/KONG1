@@ -96,3 +96,40 @@ document.addEventListener('keydown', function(event) {
       left.classList.remove('shake-arrow') 
     }); */
 });
+
+//Code for drag and drop sound into html div and play it on element Keyup
+const dropZone = document.getElementById('dropzone');
+const audioPlayer = document.getElementById('audioPlayer');
+// Prevent default drag behavior
+dropZone.addEventListener('dragover', (e) => {
+    e.preventDefault();
+    dropZone.style.borderColor = '#007bff'; // Visual feedback
+});
+dropZone.addEventListener('dragleave', () => {
+    dropZone.style.borderColor = '#ccc'; // Reset visual feedback
+});
+// Handle the dropped file
+dropZone.addEventListener('drop', (e) => {
+    e.preventDefault();
+    dropZone.style.borderColor = '#ccc'; // Reset visual feedback
+
+    const files = e.dataTransfer.files;
+    if (files.length > 0) {
+        const file = files[0];
+        // Check if the dropped file is an audio file
+        if (file.type.startsWith('audio/')) {
+            const fileURL = URL.createObjectURL(file);
+            audioPlayer.src = fileURL;
+            audioPlayer.play();
+        } else {
+            alert('Please drop an audio file.');
+        }
+    }
+});
+// Play sound on keyup
+document.addEventListener('keyup', (e) => {
+    // For example, play on 'P' keypress (keyCode 80)
+    if (e.keyCode === 80 && audioPlayer.src) {
+        audioPlayer.play();
+    }
+});
